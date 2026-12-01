@@ -1,19 +1,20 @@
 {
   "esquema": 1,
   "ferramenta": "Gerenciador de Ambientes",
-  "versao": "2.17.0",
+  "versao": "2.17.1",
   "canal": "estavel",
-  "publicado_em": "2026-11-27T14:52:09Z",
+  "publicado_em": "2026-12-01T13:40:24Z",
   "obrigatoria": false,
   "minima_suportada": "0.0.0",
   "arquivo": {
-    "nome": "GerenciadorAmbientes_v2.17.0.zip",
+    "nome": "GerenciadorAmbientes_v2.17.1.zip",
     "exe": "GerenciadorAmbientes.exe",
-    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.17.0/GerenciadorAmbientes_v2.17.0.zip",
-    "sha256": "c7ec6a8ab379a9bd7fc1b3f006de0e91b5c0d12cf335528563f4a19ef5241f75",
-    "tamanho": 41194880
+    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.17.1/GerenciadorAmbientes_v2.17.1.zip",
+    "sha256": "795fad97234160be8baaae753000fabf87ca42626fd4f6c85a12d2c89be6964e",
+    "tamanho": 41199367
   },
   "changelog": [
-    "2510 em todos os paises passa a usar AppServer 24.3.1.10, WebApp 10.2.5 e WebAgent 1.1.2; 2610 passa a usar AppServer 26.3.0.2 e WebApp 26.0.1 (exigidos pela lib 20261123). O Executar completo troca os binarios dos ambientes existentes. A opcao Padrao/Legacy do cadastro saiu; 2310 e 2410 voltam aos binarios antigos."
+    "appserver.ini: a secao [Drivers] passa a ter MULTIPROTOCOLPORT=1 e MULTIPROTOCOLPORTSECURE=0, em ambiente novo e nos existentes (ajustado ao Subir e ao Executar). Na 2610 nova o WebApp atende na porta multiprotocolo, que sem isso exigia https. Na 2510 nada muda. A linha THEME=DARK passa a nascer comentada.",
+    "Ao abrir, o Gerenciador revisa o appserver.ini de todos os ambientes cadastrados (e de novo no Subir, no Executar e na importacao): se as configuracoes estiverem separadas por uma linha em branco entre cada uma (arquivos gravados por versoes antigas), elas sao juntadas de volta, com backup do arquivo antes. Arquivo correto nao e tocado."
   ]
 }
