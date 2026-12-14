@@ -1,25 +1,20 @@
 {
   "esquema": 1,
   "ferramenta": "Gerenciador de Ambientes",
-  "versao": "2.18.0",
+  "versao": "2.19.0",
   "canal": "estavel",
-  "publicado_em": "2026-12-09T20:30:46Z",
+  "publicado_em": "2026-12-14T16:36:31Z",
   "obrigatoria": false,
   "minima_suportada": "0.0.0",
   "arquivo": {
-    "nome": "GerenciadorAmbientes_v2.18.0.zip",
+    "nome": "GerenciadorAmbientes_v2.19.0.zip",
     "exe": "GerenciadorAmbientes.exe",
-    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.18.0/GerenciadorAmbientes_v2.18.0.zip",
-    "sha256": "433d3b13679905b538ce8f2bb744a4b39524f43f0bb01cc9c88fc003ad70e136",
-    "tamanho": 41215560
+    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.19.0/GerenciadorAmbientes_v2.19.0.zip",
+    "sha256": "51bd195763fefa587bf3246f8adc3021be4834e5a2b72878a8be6951af2ccb4e",
+    "tamanho": 41217529
   },
   "changelog": [
-    "Cadastro de ambiente em abas: Ambiente, Artefatos e Opções. O botão Aplicar saiu (o Salvar faz o mesmo).",
-    "Ambiente personalizado: escolha a versão do AppServer, DbAccess, WebApp e WebAgent de cada ambiente entre as publicadas no arte; ao salvar, os binários são trocados na hora. A lista mostra um lápis nesses ambientes.",
-    "WebApp e WebAgent ganharam campo próprio no cadastro, com a pastinha para escolher o arquivo.",
-    "Configurações: aba nova Opções do programa, com Desenvolvedor?, Banco de dados na pasta do ambiente e a opção de exibir o campo Parâmetros (desligada por padrão).",
-    "Textos de ajuda viraram dicas ao passar o mouse; Diretório de temporários e Base de instalação explicados no ícone de ajuda.",
-    "Detalhes da configuração reorganizados em duas colunas: com o programa maximizado, cabe tudo sem barra de rolagem.",
-    "Nos detalhes da configuração, caminhos e URLs longos ficam numa linha só mostrando o final; o caminho completo aparece ao passar o mouse."
+    "Dev Menu: PAR e BOL Congelada abrem no servidor novo (aut-basecon.sp01.local) e instalam o WebAgent 1.1.3, que é o que elas pedem agora.",
+    "Dev Menu › WebAgent: versão 1.1.3 na lista."
   ]
 }
