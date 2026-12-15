@@ -1,20 +1,19 @@
 {
   "esquema": 1,
   "ferramenta": "Gerenciador de Ambientes",
-  "versao": "2.20.0",
+  "versao": "2.20.1",
   "canal": "estavel",
-  "publicado_em": "2026-12-15T13:42:26Z",
+  "publicado_em": "2026-12-15T13:50:47Z",
   "obrigatoria": false,
   "minima_suportada": "0.0.0",
   "arquivo": {
-    "nome": "GerenciadorAmbientes_v2.20.0.zip",
+    "nome": "GerenciadorAmbientes_v2.20.1.zip",
     "exe": "GerenciadorAmbientes.exe",
-    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.0/GerenciadorAmbientes_v2.20.0.zip",
-    "sha256": "27157d6287522127a7783e65aba60f3b7b7f7375cfa09a66ff48fdda03a648aa",
-    "tamanho": 41221394
+    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.1/GerenciadorAmbientes_v2.20.1.zip",
+    "sha256": "13dfbb302d1c6f8129bb28b3846d695f79a05f4f109db5826591fab9e6afd988",
+    "tamanho": 41221026
   },
   "changelog": [
-    "A partir de 16/12/2026, ambientes 2410 e 2510 passam a usar o AppServer 24.3.1.12 e os 2610 o 26.3.0.5, versoes minimas exigidas para o RPO D-1. A troca e automatica ao executar.",
-    "Atualizar RPO e Banco + RPO tambem atualizam o AppServer quando o RPO D-1 exige; antes, so o Executar completo fazia isso."
+    "Ambientes 2310 tambem passam a usar o AppServer 24.3.1.12 a partir de 16/12/2026, como os 2410 e 2510."
   ]
 }
