@@ -1,19 +1,21 @@
 {
   "esquema": 1,
   "ferramenta": "Gerenciador de Ambientes",
-  "versao": "2.20.1",
+  "versao": "2.20.2",
   "canal": "estavel",
-  "publicado_em": "2026-12-15T13:50:47Z",
+  "publicado_em": "2026-12-16T11:25:18Z",
   "obrigatoria": false,
   "minima_suportada": "0.0.0",
   "arquivo": {
-    "nome": "GerenciadorAmbientes_v2.20.1.zip",
+    "nome": "GerenciadorAmbientes_v2.20.2.zip",
     "exe": "GerenciadorAmbientes.exe",
-    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.1/GerenciadorAmbientes_v2.20.1.zip",
-    "sha256": "13dfbb302d1c6f8129bb28b3846d695f79a05f4f109db5826591fab9e6afd988",
-    "tamanho": 41221026
+    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.2/GerenciadorAmbientes_v2.20.2.zip",
+    "sha256": "e57423764c7d37f2b2e3c84d18f7311eadb32b6f47cee7a12f7548b7bfa85ef9",
+    "tamanho": 41226216
   },
   "changelog": [
-    "Ambientes 2310 tambem passam a usar o AppServer 24.3.1.12 a partir de 16/12/2026, como os 2410 e 2510."
+    "Localizar ambientes agora procura pelo appserver.ini em todos os discos, inclusive USB, em segundo plano e sem pesar na maquina. Comeca pela pasta base e pelo disco do Windows e segue para os outros.",
+    "So aparecem ambientes cujos caminhos do appserver.ini existem, e o programa pergunta se deseja adiciona-los assim que cada disco termina.",
+    "Remover nao apaga mais um ambiente instalado direto na pasta base (ex.: C:\\TOTVS\\Protheus), o que levaria os outros junto."
   ]
 }
