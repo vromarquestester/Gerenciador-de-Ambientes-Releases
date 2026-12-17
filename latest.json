@@ -1,20 +1,22 @@
 {
   "esquema": 1,
   "ferramenta": "Gerenciador de Ambientes",
-  "versao": "2.20.3",
+  "versao": "2.20.4",
   "canal": "estavel",
-  "publicado_em": "2026-12-16T12:19:38Z",
+  "publicado_em": "2026-12-17T13:06:50Z",
   "obrigatoria": false,
   "minima_suportada": "0.0.0",
   "arquivo": {
-    "nome": "GerenciadorAmbientes_v2.20.3.zip",
+    "nome": "GerenciadorAmbientes_v2.20.4.zip",
     "exe": "GerenciadorAmbientes.exe",
-    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.3/GerenciadorAmbientes_v2.20.3.zip",
-    "sha256": "d376f855c2f3467eafda34d8bcd75d6b367e87e6506a41b8c7770859eb80591d",
-    "tamanho": 41231705
+    "url": "https://github.com/vromarquestester/Gerenciador-de-Ambientes-Releases/releases/download/v2.20.4/GerenciadorAmbientes_v2.20.4.zip",
+    "sha256": "0010db06d83d02863316d6096c3050911218015edcacadf4acd11160c00e112c",
+    "tamanho": 41234207
   },
   "changelog": [
-    "Com os AppServer novos (24.3.1.11 e 26.3.0.4 em diante), o navegador, o link nos detalhes e o Kanoah abrem o WebApp na porta certa (a do [TCP], com /webapp) em vez da página \"O WebApp não é mais atendido por esta porta\". Ambientes com AppServer anterior continuam na porta de sempre.",
-    "Subir ambiente: o navegador só abre quando o WebApp já está respondendo."
+    "O endereço dos ambientes 2510 e 2610 agora é http://127.0.0.1:porta/webapp/, com a porta TCP do AppServer.",
+    "O campo Porta, ao adicionar, editar ou clonar um ambiente, agora é a Porta TCP (padrão 1234). Os ambientes já cadastrados mostram a porta TCP que está no appserver.ini deles.",
+    "Importar um ambiente encontrado no disco mantém a porta TCP dele, em vez de trocar para 1234.",
+    "Quando falta preencher algo em Configurações, o aviso do topo mostra \"SQL: configuração incompleta\" em vez de \"OFFLINE\", e o mouse em cima diz o que falta."
   ]
 }
